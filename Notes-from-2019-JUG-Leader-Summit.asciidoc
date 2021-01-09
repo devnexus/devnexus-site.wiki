@@ -1,0 +1,8 @@
+
+# Kids Engagement Via JUGs
+* Use Scratch
+* Github for Devoxx4Kids Lab Manuals
+* Resources:
+** code.org
+** Minecraft
+** alice.org
