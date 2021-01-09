@@ -69,12 +69,12 @@
 
 ## Polling
 ###  Show Up to Meetings
-0-25 - 14
-26-50 - 15
-51-75 - 9
-76-100 - 10
-101-150 - 2
-150+ - 3 NY, Paris, Hamburg *Virtual Jug
+* 0-25 - 14
+* 26-50 - 15
+* 51-75 - 9
+* 76-100 - 10
+* 101-150 - 2
+* 150+ - 3 NY, Paris, Hamburg *Virtual Jug
 
 ### General Poll
 * Java FX Dead Yet - 2
