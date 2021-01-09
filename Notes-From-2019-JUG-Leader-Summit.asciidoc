@@ -1,7 +1,7 @@
 # Notes From 2019 JUG Leader Summit
 
 ## JUG Communication and Collaboration Channels
-### (Techniques And Tools)
+(Techniques And Tools)
 * Join JUG Leaders Mailing List
 * Join Jug Leaders Slack Channel
 * Follow JUG List @Twitter
