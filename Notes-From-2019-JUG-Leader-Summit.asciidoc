@@ -1,5 +1,27 @@
 # Notes From 2019 JUG Leader Summit
 
+## Attendance Sustainability
+* Engage Companies
+* Transportation is easy
+* All evening event - longer sessions / food break
+* Sponsors pay for food / Annual fee
+* Members pay annual fee
+* Conference level speakers
+* Consistency **
+** Location
+** Day of week / month
+* Event registration
+** Mandatory attendee list
+* Free Parking
+* Strong team leadership / volunteers
+* Topic diversity
+* You tell a friend -> they tell 2 friends  FInd people in big orgs/companies
+* Networking @ conferences with speakers
+* Technical talks
+* Engage with Java Champions
+
+
+
 ## Diversity And Inclusion
 * Not only about Women and Men
 * Fairness / equality
@@ -19,7 +41,6 @@
 ** be empathetic
 * Highlight achievements of the underrepresented community
 * Be intentional - make it a priority
-
 
 ## JUG Communication and Collaboration Channels
 (Techniques And Tools)
@@ -45,3 +66,26 @@
 ** code.org
 ** Minecraft
 ** alice.org
+
+## Polling
+###  Show Up to Meetings
+0-25 - 14
+26-50 - 15
+51-75 - 9
+76-100 - 10
+101-150 - 2
+150+ - 3 NY, Paris, Hamburg *Virtual Jug
+
+### General Poll
+* Java FX Dead Yet - 2
+* DNI - 17
+* InterJUG Speaker Sharing - 14
+* Kid JUG Activity/Children Engagement - 9
+* New Comers Program - Speaker Development - 16
+* Jug Content Distirbution - 6 
+* Social Impact of Jugs - 3
+* Engagment Outside of Meetings - 0
+* Collaborating with non Java Meetups - 15
+* Conflict Resolution (community/board) 8
+** Harassment CBC 
+* JUG inside of a company *Enterprise JUG*
