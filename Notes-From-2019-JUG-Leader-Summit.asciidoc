@@ -1,5 +1,6 @@
+# Notes From 2019 JUG Leader Summit
 
-# Kids Engagement Via JUGs
+## Kids Engagement Via JUGs
 * Use Scratch
 * Github for Devoxx4Kids Lab Manuals
 * Resources:
