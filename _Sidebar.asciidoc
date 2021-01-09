@@ -3,7 +3,7 @@
 https://github.com/devnexus/devnexus-site/wiki[**Home**]
 
 ## JUG Leader Summit
-Notes-From-2019-JUG-Leader-Summit[**Notes From 2019 JUG Leader Summit**]
+link:Notes-From-2019-JUG-Leader-Summit[**Notes From 2019 JUG Leader Summit**]
 
 ## Help
 
