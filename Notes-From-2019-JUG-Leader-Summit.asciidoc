@@ -67,8 +67,7 @@
 ** Minecraft
 ** alice.org
 
-## Polling
-###  Show Up to Meetings
+## Show Up to Meetings
 * 0-25 - 14
 * 26-50 - 15
 * 51-75 - 9
