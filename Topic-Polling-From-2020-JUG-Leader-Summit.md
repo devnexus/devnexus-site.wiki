@@ -1,4 +1,4 @@
-# Topic Polling from 2019 JUG Leader Summit
+# Topic Polling from 2020 JUG Leader Summit
 
 ## General Poll
 * Java FX Dead Yet - 2
