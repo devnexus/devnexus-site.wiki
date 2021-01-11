@@ -12,6 +12,7 @@ link:Notes-From-2020-JUG-Leader-Summit[**Notes From 2020 JUG Leader Summit**]
 
 ### Polling
 link:Topic-Polling-from-2021-JUG-Leader-Summit[**Topic Polling from 2021 JUG Leader Summit**]
+
 link:Topic-Polling-from-2020-JUG-Leader-Summit[**Topic Polling from 2020 JUG Leader Summit**]
 
 ## Help
