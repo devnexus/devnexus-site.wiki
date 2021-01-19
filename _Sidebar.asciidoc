@@ -2,21 +2,6 @@
 
 https://github.com/devnexus/devnexus-site/wiki[**Home**]
 
-
-## Hitchhikers Guide To Running a JUG
-### Notes
-* blink:Notes-From-2021-JUG-Leader-Summit[**Notes From 2021 JUG Leader Summit**]
-** 42
-* link:Notes-From-2020-JUG-Leader-Summit[**Notes From 2020 JUG Leader Summit**]
-
-
-### Polling
-link:Topic-Polling-from-2021-JUG-Leader-Summit[**Topic Polling from 2021 JUG Leader Summit**]
-
-link:Topic-Polling-from-2020-JUG-Leader-Summit[**Topic Polling from 2020 JUG Leader Summit**]
-
-## Help
-
 ## Code Of Conduct
 
 https://devnexus.com/code-of-conduct[**Code Of Conduct**]
