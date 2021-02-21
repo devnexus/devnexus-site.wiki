@@ -21,5 +21,4 @@ event-instructions:
   permalink: archive/devnexus####/presentations/:path/instructions
 ```
 ## 2. Stop and/or Start Jekyll to generate the archived pages.
-## 3. Move results out of _site/...   to /archive/devnexus####
-
+## 3. Move results out of _site/...   to  archive/devnexus####
